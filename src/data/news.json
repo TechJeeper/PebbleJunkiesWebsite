@@ -1,5 +1,18 @@
 [
   {
+    "id": "bsky-d881edc576",
+    "date": "2026-11-28",
+    "source": "Bluesky · Eric Migicovsky",
+    "title": "PebbleOS running on risc-v (esp32-c3) and xtensa (esp32-s3) btw. Any e-ink fps hackers out there? Can you hel…",
+    "blurb": "PebbleOS running on risc-v (esp32-c3) and xtensa (esp32-s3) btw. Any e-ink fps hackers out there? Can you help boost the framerate and reduce ghosting? Any tips? github.com/ericmigi/Peb...",
+    "href": "https://bsky.app/profile/ericmigi.com/post/3n3faw7rfw224",
+    "tags": [
+      "bluesky",
+      "core"
+    ],
+    "auto": true
+  },
+  {
     "id": "bsky-ff1c4c358d",
     "date": "2026-11-27",
     "source": "Bluesky · Eric Migicovsky",
@@ -501,19 +514,6 @@
     "tags": [
       "bluesky",
       "core"
-    ],
-    "auto": true
-  },
-  {
-    "id": "blog-57cb862b58",
-    "date": "2026-09-30",
-    "source": "rePebble Blog",
-    "title": "Pebble Round 2 Starts Shipping!",
-    "blurb": "TLDR PR2 is in production!! See all the strap options What you need to know about Pebble Round 2 Address confirmation email instructions FAQ Pebble Round 2 is in production!! Finally! 😌 We’re not out of the woods yet,…",
-    "href": "https://repebble.com/blog/pebble-round-2-starts-shipping",
-    "tags": [
-      "core",
-      "blog"
     ],
     "auto": true
   }
