@@ -1,5 +1,44 @@
 [
   {
+    "id": "bsky-104374fe7c",
+    "date": "2026-12-02",
+    "source": "Bluesky · Eric Migicovsky",
+    "title": "Jumping back on the PEBBLE bandwagon has never felt better! It's like coming home - to something you know and…",
+    "blurb": "Jumping back on the PEBBLE bandwagon has never felt better! It's like coming home - to something you know and love! Kudos @ericmigi.com! #PebbleTime2 #PebbleWatch",
+    "href": "https://bsky.app/profile/ericmigi.com/post/3n3ob4m76jk2x",
+    "tags": [
+      "bluesky",
+      "core"
+    ],
+    "auto": true
+  },
+  {
+    "id": "bsky-7e8135b922",
+    "date": "2026-12-02",
+    "source": "Bluesky · Eric Migicovsky",
+    "title": "pebbleos running on watchy from @sqfmi.com just for fun 😄 Slowly working through my box of electronics, seei…",
+    "blurb": "pebbleos running on watchy from @sqfmi.com just for fun 😄 Slowly working through my box of electronics, seeing which things can run pebbleos",
+    "href": "https://bsky.app/profile/ericmigi.com/post/3n3pnl47ax22l",
+    "tags": [
+      "bluesky",
+      "core"
+    ],
+    "auto": true
+  },
+  {
+    "id": "bsky-6dbb41fbe5",
+    "date": "2026-12-01",
+    "source": "Bluesky · Eric Migicovsky",
+    "title": "Another winner from @ericmigi.com and the team from @repebble.com",
+    "blurb": "Another winner from @ericmigi.com and the team from @repebble.com",
+    "href": "https://bsky.app/profile/ericmigi.com/post/3n3mu535uxk2b",
+    "tags": [
+      "bluesky",
+      "core"
+    ],
+    "auto": true
+  },
+  {
     "id": "bsky-d881edc576",
     "date": "2026-11-28",
     "source": "Bluesky · Eric Migicovsky",
@@ -477,44 +516,5 @@
       "sdk",
       "core"
     ]
-  },
-  {
-    "id": "bsky-db3ff49d33",
-    "date": "2026-10-22",
-    "source": "Bluesky · Eric Migicovsky",
-    "title": "Pebble devs - we're working on something big for you 👀The biggest change to the SDK since...forever. Plugins…",
-    "blurb": "Pebble devs - we're working on something big for you 👀The biggest change to the SDK since...forever. Plugins: headless apps that provide data (eg weather, finance, traffic) or offer actions (home control, music, webhoo…",
-    "href": "https://bsky.app/profile/ericmigi.com/post/3myi5hrwlqk2f",
-    "tags": [
-      "bluesky",
-      "core"
-    ],
-    "auto": true
-  },
-  {
-    "id": "bsky-ae390e2a5b",
-    "date": "2026-10-21",
-    "source": "Bluesky · Eric Migicovsky",
-    "title": "it's always nice to see one of the core ideas of Pebble 2.0 resonating with folks. It's definitely different…",
-    "blurb": "it's always nice to see one of the core ideas of Pebble 2.0 resonating with folks. It's definitely different than how all other gadgets are made. we build Pebble for ourselves and don't worry too much about 'competing'…",
-    "href": "https://bsky.app/profile/ericmigi.com/post/3myfuhf7enc2j",
-    "tags": [
-      "bluesky",
-      "core"
-    ],
-    "auto": true
-  },
-  {
-    "id": "bsky-3599aa0492",
-    "date": "2026-10-21",
-    "source": "Bluesky · Eric Migicovsky",
-    "title": "PebbleOS runs in browser (pebbleos.readthedocs.io/en/latest/pl...) and...on Apple watch??",
-    "blurb": "PebbleOS runs in browser (pebbleos.readthedocs.io/en/latest/pl...) and...on Apple watch??",
-    "href": "https://bsky.app/profile/ericmigi.com/post/3myfn5p4gac2m",
-    "tags": [
-      "bluesky",
-      "core"
-    ],
-    "auto": true
   }
 ]
