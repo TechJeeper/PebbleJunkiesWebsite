@@ -1,5 +1,18 @@
 [
   {
+    "id": "bsky-c9b119cbbf",
+    "date": "2026-12-03",
+    "source": "Bluesky · Eric Migicovsky",
+    "title": "Just get a Pebble.",
+    "blurb": "Just get a Pebble.",
+    "href": "https://bsky.app/profile/ericmigi.com/post/3n3q5pi4k7c2a",
+    "tags": [
+      "bluesky",
+      "core"
+    ],
+    "auto": true
+  },
+  {
     "id": "bsky-104374fe7c",
     "date": "2026-12-02",
     "source": "Bluesky · Eric Migicovsky",
@@ -504,17 +517,5 @@
       "core"
     ],
     "auto": true
-  },
-  {
-    "id": "plugins",
-    "date": "2026-10-22",
-    "source": "Bluesky · Eric Migicovsky",
-    "title": "Pebble Plugins preview — biggest SDK change in years",
-    "blurb": "Headless JS plugins on the phone feed weather, calendar, home control, and more to watchfaces and Index. New permissions model for location and network.",
-    "href": "https://developer.repebble.com/guides/plugins/",
-    "tags": [
-      "sdk",
-      "core"
-    ]
   }
 ]
