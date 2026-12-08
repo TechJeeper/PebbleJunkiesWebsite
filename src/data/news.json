@@ -1,5 +1,18 @@
 [
   {
+    "id": "bsky-f01094a509",
+    "date": "2026-12-08",
+    "source": "Bluesky · Eric Migicovsky",
+    "title": "In NYC for a few days. Cool being able to ask Index 01 for the closest subway train times and seeing it pop u…",
+    "blurb": "In NYC for a few days. Cool being able to ask Index 01 for the closest subway train times and seeing it pop up on watch apps.repebble.com/nyc-subway_9...",
+    "href": "https://bsky.app/profile/ericmigi.com/post/3n46fzhltxk2u",
+    "tags": [
+      "bluesky",
+      "core"
+    ],
+    "auto": true
+  },
+  {
     "id": "bsky-c9b119cbbf",
     "date": "2026-12-03",
     "source": "Bluesky · Eric Migicovsky",
@@ -499,19 +512,6 @@
     "title": "The Pebble appstore (apps.rePebble.com) now features - Top Charts of most used watchfaces (sort by publish da…",
     "blurb": "The Pebble appstore (apps.rePebble.com) now features - Top Charts of most used watchfaces (sort by publish date to see the newest up-and-coming apps/faces) - watchfaces now run live in the browser (on PebbleOS running i…",
     "href": "https://bsky.app/profile/ericmigi.com/post/3myl2lds6tc2c",
-    "tags": [
-      "bluesky",
-      "core"
-    ],
-    "auto": true
-  },
-  {
-    "id": "bsky-981ab6d6b4",
-    "date": "2026-10-23",
-    "source": "Bluesky · Eric Migicovsky",
-    "title": "Location Sharing plugin for Pebble and Index - gets data from your Google Maps and Apple Find My shared locat…",
-    "blurb": "Location Sharing plugin for Pebble and Index - gets data from your Google Maps and Apple Find My shared locations. I made it show biking/walking distance if they're closer by!",
-    "href": "https://bsky.app/profile/ericmigi.com/post/3mykzqbzb7k2h",
     "tags": [
       "bluesky",
       "core"
