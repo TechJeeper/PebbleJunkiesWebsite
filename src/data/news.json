@@ -1,5 +1,19 @@
 [
   {
+    "id": "bsky-75686637ed",
+    "date": "2026-12-13",
+    "source": "Bluesky · Eric Migicovsky",
+    "title": "Demo keyboard on e-paper pushing 30+ FPS",
+    "blurb": "Eric highlights a demo keyboard on e-ink running over 30 FPS — credit to the InkBoy project — a fun hint at how far Pebble-class displays can be pushed with the right tricks.",
+    "href": "https://bsky.app/profile/ericmigi.com/post/3n4jdkj5gxc22",
+    "tags": [
+      "bluesky",
+      "core",
+      "developers"
+    ],
+    "auto": true
+  },
+  {
     "id": "bsky-f01094a509",
     "date": "2026-12-08",
     "source": "Bluesky · Eric Migicovsky",
