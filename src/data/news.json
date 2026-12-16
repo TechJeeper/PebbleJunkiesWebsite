@@ -1,5 +1,18 @@
 [
   {
+    "id": "blog-62378a6984",
+    "date": "2026-12-15",
+    "source": "Rebble Blog",
+    "title": "A Decade of Rebble",
+    "blurb": "<p>On December 9th, 2016 we <a href=\"https://rebble.io/2016/12/09/rebble-pebble-reborn.html\">shared a blog post</a> christening Rebble as “Pebble Reborn” and declaring “The aim of Rebble is to bring many disparate effor…",
+    "href": "https://rebble.io/2026/12/15/a-decade-of-rebble.html",
+    "tags": [
+      "rebble",
+      "blog"
+    ],
+    "auto": true
+  },
+  {
     "id": "bsky-75686637ed",
     "date": "2026-12-13",
     "source": "Bluesky · Eric Migicovsky",
@@ -500,32 +513,6 @@
     "title": "publish Pebble apps easily from CI! developer.repebble.com/guides/appst...",
     "blurb": "publish Pebble apps easily from CI! developer.repebble.com/guides/appst...",
     "href": "https://bsky.app/profile/ericmigi.com/post/3mysvymaev22n",
-    "tags": [
-      "bluesky",
-      "core"
-    ],
-    "auto": true
-  },
-  {
-    "id": "bsky-a74ef4c7fd",
-    "date": "2026-10-26",
-    "source": "Bluesky · Eric Migicovsky",
-    "title": "Pebble watches last a loooooong time on a battery charge. But it depends on the watchface you pick! Some feat…",
-    "blurb": "Pebble watches last a loooooong time on a battery charge. But it depends on the watchface you pick! Some feature beautiful animations, which may slightly decrease battery life. Now you can view that impact on the Pebble…",
-    "href": "https://bsky.app/profile/ericmigi.com/post/3mysd4vo52s2a",
-    "tags": [
-      "bluesky",
-      "core"
-    ],
-    "auto": true
-  },
-  {
-    "id": "bsky-ec4d8980c5",
-    "date": "2026-10-23",
-    "source": "Bluesky · Eric Migicovsky",
-    "title": "The Pebble appstore (apps.rePebble.com) now features - Top Charts of most used watchfaces (sort by publish da…",
-    "blurb": "The Pebble appstore (apps.rePebble.com) now features - Top Charts of most used watchfaces (sort by publish date to see the newest up-and-coming apps/faces) - watchfaces now run live in the browser (on PebbleOS running i…",
-    "href": "https://bsky.app/profile/ericmigi.com/post/3myl2lds6tc2c",
     "tags": [
       "bluesky",
       "core"
