@@ -1,5 +1,19 @@
 [
   {
+    "id": "help-shipping-dec10",
+    "date": "2026-12-10",
+    "source": "Pebble Help Center",
+    "title": "Shipping timelines refresh — Round 2, Time 2, Index 01",
+    "blurb": "Trevor’s Dec 10 update: Round 2 pre-orders still on track to finish by end of December; address-confirmation emails land when your batch is ready. Time 2 backlog cleared — buy-now stock ships in 48h. Index 01 sizes mostly in stock.",
+    "href": "https://help.repebble.com/en/articles/14892130-shipping-timelines",
+    "tags": [
+      "core",
+      "hardware",
+      "round-2"
+    ],
+    "auto": true
+  },
+  {
     "id": "blog-62378a6984",
     "date": "2026-12-15",
     "source": "Rebble Blog",
