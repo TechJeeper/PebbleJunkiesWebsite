@@ -1,19 +1,5 @@
 [
   {
-    "id": "help-shipping-dec10",
-    "date": "2026-12-10",
-    "source": "Pebble Help Center",
-    "title": "Shipping timelines refresh — Round 2, Time 2, Index 01",
-    "blurb": "Trevor’s Dec 10 update: Round 2 pre-orders still on track to finish by end of December; address-confirmation emails land when your batch is ready. Time 2 backlog cleared — buy-now stock ships in 48h. Index 01 sizes mostly in stock.",
-    "href": "https://help.repebble.com/en/articles/14892130-shipping-timelines",
-    "tags": [
-      "core",
-      "hardware",
-      "round-2"
-    ],
-    "auto": true
-  },
-  {
     "id": "blog-62378a6984",
     "date": "2026-12-15",
     "source": "Rebble Blog",
@@ -37,6 +23,20 @@
       "bluesky",
       "core",
       "developers"
+    ],
+    "auto": true
+  },
+  {
+    "id": "help-shipping-dec10",
+    "date": "2026-12-10",
+    "source": "Pebble Help Center",
+    "title": "Shipping timelines refresh — Round 2, Time 2, Index 01",
+    "blurb": "Trevor’s Dec 10 update: Round 2 pre-orders still on track to finish by end of December; address-confirmation emails land when your batch is ready. Time 2 backlog cleared — buy-now stock ships in 48h. Index 01 sizes mostly in stock.",
+    "href": "https://help.repebble.com/en/articles/14892130-shipping-timelines",
+    "tags": [
+      "core",
+      "hardware",
+      "round-2"
     ],
     "auto": true
   },
@@ -514,19 +514,6 @@
     "title": "Enjoying this trip back in time... apps.repebble.com/sensory_aa1f...",
     "blurb": "Enjoying this trip back in time... apps.repebble.com/sensory_aa1f...",
     "href": "https://bsky.app/profile/ericmigi.com/post/3myx42zag3k2l",
-    "tags": [
-      "bluesky",
-      "core"
-    ],
-    "auto": true
-  },
-  {
-    "id": "bsky-7fdd6b32b8",
-    "date": "2026-10-26",
-    "source": "Bluesky · Eric Migicovsky",
-    "title": "publish Pebble apps easily from CI! developer.repebble.com/guides/appst...",
-    "blurb": "publish Pebble apps easily from CI! developer.repebble.com/guides/appst...",
-    "href": "https://bsky.app/profile/ericmigi.com/post/3mysvymaev22n",
     "tags": [
       "bluesky",
       "core"
