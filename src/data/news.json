@@ -1,5 +1,31 @@
 [
   {
+    "id": "bsky-366a1c6842",
+    "date": "2026-12-23",
+    "source": "Bluesky · Eric Migicovsky",
+    "title": "Great write up on PR2! Thanks ijbrekke www.reddit.com/r/pebble/com...",
+    "blurb": "Great write up on PR2! Thanks ijbrekke www.reddit.com/r/pebble/com...",
+    "href": "https://bsky.app/profile/ericmigi.com/post/3n5cvgbufms2k",
+    "tags": [
+      "bluesky",
+      "core"
+    ],
+    "auto": true
+  },
+  {
+    "id": "blog-98ba921d2d",
+    "date": "2026-12-22",
+    "source": "rePebble Blog",
+    "title": "Pebble Round 2 Starts Shipping!",
+    "blurb": "TLDR PR2 is in production!! See all the strap options What you need to know about Pebble Round 2 Address confirmation email instructions FAQ Pebble Round 2 i... More",
+    "href": "https://repebble.com/blogs/blog/pebble-round-2-starts-shipping",
+    "tags": [
+      "core",
+      "blog"
+    ],
+    "auto": true
+  },
+  {
     "id": "blog-62378a6984",
     "date": "2026-12-15",
     "source": "Rebble Blog",
@@ -232,19 +258,6 @@
     "tags": [
       "bluesky",
       "core"
-    ],
-    "auto": true
-  },
-  {
-    "id": "blog-98ba921d2d",
-    "date": "2026-11-14",
-    "source": "rePebble Blog",
-    "title": "Pebble Round 2 Starts Shipping!",
-    "blurb": "TLDR PR2 is in production!! See all the strap options What you need to know about Pebble Round 2 Address confirmation email instructions FAQ Pebble Round 2 i... More",
-    "href": "https://repebble.com/blogs/blog/pebble-round-2-starts-shipping",
-    "tags": [
-      "core",
-      "blog"
     ],
     "auto": true
   },
@@ -501,19 +514,6 @@
     "title": "next batch of Round 2's out the factory door - ramping up slowly but surely!",
     "blurb": "next batch of Round 2's out the factory door - ramping up slowly but surely!",
     "href": "https://bsky.app/profile/ericmigi.com/post/3mz4ccmljsc2w",
-    "tags": [
-      "bluesky",
-      "core"
-    ],
-    "auto": true
-  },
-  {
-    "id": "bsky-c303162adf",
-    "date": "2026-10-28",
-    "source": "Bluesky · Eric Migicovsky",
-    "title": "Enjoying this trip back in time... apps.repebble.com/sensory_aa1f...",
-    "blurb": "Enjoying this trip back in time... apps.repebble.com/sensory_aa1f...",
-    "href": "https://bsky.app/profile/ericmigi.com/post/3myx42zag3k2l",
     "tags": [
       "bluesky",
       "core"
