@@ -1,5 +1,31 @@
 [
   {
+    "id": "blog-b3b344b7f2",
+    "date": "2026-12-24",
+    "source": "rePebble Blog",
+    "title": "Mega Pebble software update!",
+    "blurb": "TLDR Plugins! Find My Phone, bigger fonts, dark mode and more More battery life Community has been busy… What’s next I thought Pebble software was pretty muc... More",
+    "href": "https://repebble.com/blogs/blog/mega-pebble-software-update",
+    "tags": [
+      "core",
+      "blog"
+    ],
+    "auto": true
+  },
+  {
+    "id": "bsky-292ffbc775",
+    "date": "2026-12-24",
+    "source": "Bluesky · Eric Migicovsky",
+    "title": "Full details on the blog too! With instructions and links on how to use all the new features and apps repebbl…",
+    "blurb": "Full details on the blog too! With instructions and links on how to use all the new features and apps repebble.com/blog/mega-pe...",
+    "href": "https://bsky.app/profile/ericmigi.com/post/3n5ey6kpod22g",
+    "tags": [
+      "bluesky",
+      "core"
+    ],
+    "auto": true
+  },
+  {
     "id": "bsky-366a1c6842",
     "date": "2026-12-23",
     "source": "Bluesky · Eric Migicovsky",
@@ -14,7 +40,7 @@
   },
   {
     "id": "blog-98ba921d2d",
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "source": "rePebble Blog",
     "title": "Pebble Round 2 Starts Shipping!",
     "blurb": "TLDR PR2 is in production!! See all the strap options What you need to know about Pebble Round 2 Address confirmation email instructions FAQ Pebble Round 2 i... More",
@@ -22,6 +48,19 @@
     "tags": [
       "core",
       "blog"
+    ],
+    "auto": true
+  },
+  {
+    "id": "bsky-cb63eafc1c",
+    "date": "2026-12-23",
+    "source": "Bluesky · Eric Migicovsky",
+    "title": "There's been so many improvements to PebbleOS over the last few months that I had to finally get back in the…",
+    "blurb": "There's been so many improvements to PebbleOS over the last few months that I had to finally get back in the saddle and film a new Tick Talk episode! youtu.be/jakJXBgNlQA",
+    "href": "https://bsky.app/profile/ericmigi.com/post/3n5eg6xvi7c26",
+    "tags": [
+      "bluesky",
+      "core"
     ],
     "auto": true
   },
@@ -476,44 +515,6 @@
     "title": "Folks in BC - we almost got the fix out in time for (lack of) time change, but it's still in beta testing. Yo…",
     "blurb": "Folks in BC - we almost got the fix out in time for (lack of) time change, but it's still in beta testing. You can get it here rePebble.com/account",
     "href": "https://bsky.app/profile/ericmigi.com/post/3mzb6hnm3422v",
-    "tags": [
-      "bluesky",
-      "core"
-    ],
-    "auto": true
-  },
-  {
-    "id": "round2-ramp",
-    "date": "2026-10-30",
-    "source": "Bluesky · Eric Migicovsky",
-    "title": "Next batch of Round 2s leave the factory",
-    "blurb": "Production ramping slowly but surely. Keep an eye on order confirmation emails from info@repebble.com.",
-    "href": "https://bsky.app/profile/ericmigi.com",
-    "tags": [
-      "hardware",
-      "round-2"
-    ]
-  },
-  {
-    "id": "bsky-1e4bcc58de",
-    "date": "2026-10-30",
-    "source": "Bluesky · Eric Migicovsky",
-    "title": "All sizes of Index 01 are now in stock on rePebble.com/index and ship within 48 hours! If you pre-ordered but…",
-    "blurb": "All sizes of Index 01 are now in stock on rePebble.com/index and ship within 48 hours! If you pre-ordered but didn't select your size yet, go to orders.rePebble.com and pick your size.",
-    "href": "https://bsky.app/profile/ericmigi.com/post/3mz4foc6pqk2h",
-    "tags": [
-      "bluesky",
-      "core"
-    ],
-    "auto": true
-  },
-  {
-    "id": "bsky-c68e133066",
-    "date": "2026-10-30",
-    "source": "Bluesky · Eric Migicovsky",
-    "title": "next batch of Round 2's out the factory door - ramping up slowly but surely!",
-    "blurb": "next batch of Round 2's out the factory door - ramping up slowly but surely!",
-    "href": "https://bsky.app/profile/ericmigi.com/post/3mz4ccmljsc2w",
     "tags": [
       "bluesky",
       "core"
