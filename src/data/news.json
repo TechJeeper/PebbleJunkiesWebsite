@@ -1,5 +1,18 @@
 [
   {
+    "id": "bsky-9bedb506d7",
+    "date": "2026-12-26",
+    "source": "Bluesky · Eric Migicovsky",
+    "title": "Just added 'My Apps' to rePebble.com/changelog so you can see all the updates to apps/faces you've installed…",
+    "blurb": "Just added 'My Apps' to rePebble.com/changelog so you can see all the updates to apps/faces you've installed in one place!",
+    "href": "https://bsky.app/profile/ericmigi.com/post/3n5lcxb2lhc27",
+    "tags": [
+      "bluesky",
+      "core"
+    ],
+    "auto": true
+  },
+  {
     "id": "blog-b3b344b7f2",
     "date": "2026-12-24",
     "source": "rePebble Blog",
@@ -502,19 +515,6 @@
     "title": "Just in case your life was missing a Teletype watchface (featuring live BBC news), nathanm95 made one for you…",
     "blurb": "Just in case your life was missing a Teletype watchface (featuring live BBC news), nathanm95 made one for you! apps.repebble.com/d3075d195305...",
     "href": "https://bsky.app/profile/ericmigi.com/post/3mzimflq3w22b",
-    "tags": [
-      "bluesky",
-      "core"
-    ],
-    "auto": true
-  },
-  {
-    "id": "bsky-91ecc8c70c",
-    "date": "2026-11-01",
-    "source": "Bluesky · Eric Migicovsky",
-    "title": "Folks in BC - we almost got the fix out in time for (lack of) time change, but it's still in beta testing. Yo…",
-    "blurb": "Folks in BC - we almost got the fix out in time for (lack of) time change, but it's still in beta testing. You can get it here rePebble.com/account",
-    "href": "https://bsky.app/profile/ericmigi.com/post/3mzb6hnm3422v",
     "tags": [
       "bluesky",
       "core"
