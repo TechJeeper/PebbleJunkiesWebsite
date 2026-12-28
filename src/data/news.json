@@ -1,5 +1,18 @@
 [
   {
+    "id": "bsky-d42cab4bc2",
+    "date": "2026-12-27",
+    "source": "Bluesky · Eric Migicovsky",
+    "title": "damn that looks pretty cool. nice 📸 of Round 2, mrded! www.reddit.com/r/pebble/com...",
+    "blurb": "damn that looks pretty cool. nice 📸 of Round 2, mrded! www.reddit.com/r/pebble/com...",
+    "href": "https://bsky.app/profile/ericmigi.com/post/3n5ob6r4yvk2m",
+    "tags": [
+      "bluesky",
+      "core"
+    ],
+    "auto": true
+  },
+  {
     "id": "bsky-9bedb506d7",
     "date": "2026-12-26",
     "source": "Bluesky · Eric Migicovsky",
@@ -502,19 +515,6 @@
     "title": "Fireplace watchface on Pebble Time 2, complete with sound effect.",
     "blurb": "Fireplace watchface on Pebble Time 2, complete with sound effect.",
     "href": "https://bsky.app/profile/ericmigi.com/post/3mzlzwu3nbs25",
-    "tags": [
-      "bluesky",
-      "core"
-    ],
-    "auto": true
-  },
-  {
-    "id": "bsky-66cf779499",
-    "date": "2026-11-04",
-    "source": "Bluesky · Eric Migicovsky",
-    "title": "Just in case your life was missing a Teletype watchface (featuring live BBC news), nathanm95 made one for you…",
-    "blurb": "Just in case your life was missing a Teletype watchface (featuring live BBC news), nathanm95 made one for you! apps.repebble.com/d3075d195305...",
-    "href": "https://bsky.app/profile/ericmigi.com/post/3mzimflq3w22b",
     "tags": [
       "bluesky",
       "core"
