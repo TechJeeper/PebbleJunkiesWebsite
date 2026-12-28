@@ -147,6 +147,17 @@
     ]
   },
   {
+    "id": "mega-software-dec2026",
+    "date": "2026-12-23",
+    "era": "revival",
+    "title": "Mega Pebble software update",
+    "summary": "Plugins in the phone app, Find My Phone, bigger fonts, dark mode, notification grouping, and more — a packed changelog after a year of community hacking.",
+    "links": [
+      { "label": "rePebble blog", "href": "https://repebble.com/blogs/blog/mega-pebble-software-update" },
+      { "label": "Changelog", "href": "https://repebble.com/changelog" }
+    ]
+  },
+  {
     "id": "plugins-live",
     "date": "2026-11-05",
     "era": "revival",

@@ -1,5 +1,19 @@
 [
   {
+    "id": "help-shipping-dec28",
+    "date": "2026-12-28",
+    "source": "Pebble Help Center",
+    "title": "Round 2 shipping wave — half of pre-orders out",
+    "blurb": "Trevor’s Dec 28 note: more than half of Pebble Round 2 pre-orders have shipped; everyone still waiting should get an address-confirmation email within 2–3 weeks while the line keeps ramping. Time 2 backlog remains cleared (48h buy-now). Index 01 mostly in stock.",
+    "href": "https://help.repebble.com/en/articles/14892130-shipping-timelines",
+    "tags": [
+      "core",
+      "hardware",
+      "round-2"
+    ],
+    "auto": true
+  },
+  {
     "id": "bsky-d42cab4bc2",
     "date": "2026-12-27",
     "source": "Bluesky · Eric Migicovsky",
