@@ -1,5 +1,18 @@
 [
   {
+    "id": "bsky-31347afd78",
+    "date": "2026-12-29",
+    "source": "Bluesky · Eric Migicovsky",
+    "title": "more nice words are rolling in for Round 2! great to see :) www.reddit.com/r/pebble/com...",
+    "blurb": "more nice words are rolling in for Round 2! great to see :) www.reddit.com/r/pebble/com...",
+    "href": "https://bsky.app/profile/ericmigi.com/post/3n5thg3nvec2m",
+    "tags": [
+      "bluesky",
+      "core"
+    ],
+    "auto": true
+  },
+  {
     "id": "bsky-d42cab4bc2",
     "date": "2026-12-27",
     "source": "Bluesky · Eric Migicovsky",
@@ -502,19 +515,6 @@
     "title": "Pebble plugins are now live in the latest SDK (pebble sdk install latest) and on CloudPebble.rePebble.com! Up…",
     "blurb": "Pebble plugins are now live in the latest SDK (pebble sdk install latest) and on CloudPebble.rePebble.com! Update mobile app and give them a spin (Settings → Plugins) Check out Plugins on apps.rePebble.com/plugins (devs…",
     "href": "https://bsky.app/profile/ericmigi.com/post/3mzljsdpawc2w",
-    "tags": [
-      "bluesky",
-      "core"
-    ],
-    "auto": true
-  },
-  {
-    "id": "bsky-c174133251",
-    "date": "2026-11-05",
-    "source": "Bluesky · Eric Migicovsky",
-    "title": "Fireplace watchface on Pebble Time 2, complete with sound effect.",
-    "blurb": "Fireplace watchface on Pebble Time 2, complete with sound effect.",
-    "href": "https://bsky.app/profile/ericmigi.com/post/3mzlzwu3nbs25",
     "tags": [
       "bluesky",
       "core"
